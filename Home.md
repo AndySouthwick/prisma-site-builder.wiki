@@ -1,0 +1,1 @@
+There will be an in-depth tut on how to install and use this tool with the corresponding prisma-grpahql server!
