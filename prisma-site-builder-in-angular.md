@@ -17,10 +17,23 @@
 
 I'm taking some liberties believing that you have node installed.
 
-After project is running create a user on the gql query gui 
+After the project is running create a user on the gql query GUI 
+
 10. got to localhost:4000
 11. run this mutation in the GUI `mutation{
   createUser(name: "<NAME OF USER>" email: "<EMAIL FOR USER>" hashed: "<PWD>){
     id
   }
 }`
+#### on angular project
+12. Copy the created user id and navigate to the page service in the Angular project and paste in as the id variable in the createNewPage function 
+
+`createNewPage (title): Observable<any> {
+     return this.apollo.mutate({
+       mutation: this.createPage,
+       variables: {
+         title: title,
+         id: 'cjygedbef001k0847vi3jd2yx'
+       }
+     }).pipe(map(({data}) => data));
+  }`
