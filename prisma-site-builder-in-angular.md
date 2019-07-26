@@ -33,7 +33,7 @@ After the project is running create a user on the gql query GUI
        mutation: this.createPage,
        variables: {
          title: title,
-         id: 'cjygedbef001k0847vi3jd2yx'
+        ** id: 'cjygedbef001k0847vi3jd2yx'**
        }
      }).pipe(map(({data}) => data));
   }`
