@@ -37,3 +37,6 @@ After the project is running create a user on the gql query GUI
        }
      }).pipe(map(({data}) => data));
   }`
+
+13. Navigate to the localhost:4200/dashboard or the port your Angular app is running on
+14. Create a page
